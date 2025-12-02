@@ -1,0 +1,32 @@
+# Real-life horizon of chemistry
+
+Short description
+This repository contains the code, data, and notes for "Real-life horizon of chemistry" — a project exploring [brief one-line summary of aims].
+
+Author
+- WldyDes1 (GitHub: @WldyDes1)  
+- Contact: your.email@example.com
+
+Academic summary
+- Objective: Describe the scientific question and why it matters.
+- Methods: Brief list of methods / datasets / simulations used.
+- Key results: One-line summary of main findings (or "Work in progress").
+
+Publications / Outputs
+- [Paper Title], Journal, Year — DOI or link
+- Preprint: link
+
+How to cite
+If this repo or associated paper is used, please cite:
+- Provide citation text or use CITATION.cff (see file in repo).
+
+How to run
+1. Requirements: Python 3.10, numpy, pandas, ...  
+2. Install: pip install -r requirements.txt  
+3. Example: python scripts/run_example.py
+
+GitHub Pages / Website
+This repository includes an optional GitHub Pages site (docs/ or index.html). To enable: Settings → Pages → select branch 'main' (or whichever) and /docs or root.
+
+License
+Content is available under CC-BY 4.0 (or choose another). Code licensed MIT (or choose).
